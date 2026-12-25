@@ -1,0 +1,5 @@
+watchdog
+psutil
+flask
+requests
+pytest

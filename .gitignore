@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+# Secrets and keys
+.env
+*.pem
+*.key
+*.crt
+# Runtime data
+*.db
+*.sqlite3
+*.log
+*.pcap
+*.pcapng
+eve.json
+snapshots/
+recovered/
+lab-data/
+# VM images and models
+*.utm/
+*.iso
+*.qcow2
+*.vmdk
+*.gguf
+# macOS
+.DS_Store
