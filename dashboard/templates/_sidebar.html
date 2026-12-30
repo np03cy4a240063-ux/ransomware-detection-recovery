@@ -1,0 +1,13 @@
+<aside class="sidebar">
+  <a class="brand" href="/overview"><span class="brand-mark">S</span><span>ShieldBack</span></a>
+  <div class="side-label">WORKSPACE</div>
+  <nav class="side-nav">
+    <a class="{% if active == 'overview' %}active{% endif %}" href="/overview"><span>▦</span> Overview</a>
+    <a class="{% if active == 'incidents' %}active{% endif %}" href="/incidents"><span>⌁</span> Incidents</a>
+    <a class="{% if active == 'recovery' %}active{% endif %}" href="/recovery"><span>↶</span> Recovery</a>
+    <a class="{% if active == 'baseline' %}active{% endif %}" href="/baseline"><span>⌁</span> Baseline</a>
+    <a class="{% if active == 'folders' %}active{% endif %}" href="/protected-folders"><span>▣</span> Protected folders</a>
+    <a class="{% if active == 'settings' %}active{% endif %}" href="/settings"><span>⚙</span> Settings</a>
+  </nav>
+  <div class="sidebar-bottom"><span class="online-dot"></span><span>Local protection</span><small>Prototype</small></div>
+</aside>
