@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="app-shell">
+  {% include "_sidebar.html" %}
+  <main class="main-panel">
+    <header class="topbar">
+      <div><span class="eyebrow">SHIELDBACK / WORKSPACE</span><h1>{% block page_heading %}Overview{% endblock %}</h1></div>
+      <div class="topbar-right"><span class="status-pill"><i></i> Monitoring</span><span class="avatar">U</span></div>
+    </header>
+    <section class="page-content">{% block page_content %}{% endblock %}</section>
+  </main>
+</div>
+{% endblock %}
