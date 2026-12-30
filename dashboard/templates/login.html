@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10246b">
+  <title>Sign in | ShieldBack</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/login.css') }}">
+</head>
+<body class="login-page">
+  <main class="login-layout">
+    <section class="login-intro">
+      <a class="login-brand" href="/"> <span class="brand-symbol">S</span> ShieldBack</a>
+      <div class="intro-message">
+        <p class="eyebrow">PERSONAL FILE PROTECTION</p>
+        <h1>Know when ransomware strikes. Get your files back.</h1>
+        <p>Monitor unusual file activity, understand security alerts and keep recovery points for the files that matter.</p>
+      </div>
+      <p class="intro-caption">Local monitoring. Clear explanations. Safer recovery.</p>
+    </section>
+
+    <section class="login-side">
+      <div class="login-card">
+        <div class="mobile-brand"><span class="brand-symbol">S</span> ShieldBack</div>
+        <p class="form-eyebrow">WELCOME BACK</p>
+        <h2>Sign in</h2>
+        <p class="form-description">Enter your account details to open your workspace.</p>
+
+        {% if error %}
+          <div class="form-error" role="alert">{{ error }}</div>
+        {% endif %}
+
+        <form method="post" action="{{ url_for('login') if 'login' in current_app.view_functions else '/login' }}">
+          {% if token is defined %}
+            <input type="hidden" name="token" value="{{ token }}">
+          {% endif %}
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" placeholder="name@example.com" autocomplete="username" required>
+
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" placeholder="Enter your password" autocomplete="current-password" required>
+
+          <button type="submit" class="sign-in-button">Sign in</button>
+        </form>
+
+        <p class="account-note">Your account is used to access this device's protection dashboard.</p>
+      </div>
+      <footer class="login-footer">ShieldBack · Ransomware Detection and Recovery</footer>
+    </section>
+  </main>
+</body>
+</html>
