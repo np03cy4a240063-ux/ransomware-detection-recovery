@@ -30,7 +30,7 @@
           <div class="form-error" role="alert">{{ error }}</div>
         {% endif %}
 
-        <form method="post" action="{{ url_for('login') if 'login' in current_app.view_functions else '/login' }}">
+        <form method="post" action="/login">
           {% if token is defined %}
             <input type="hidden" name="token" value="{{ token }}">
           {% endif %}
